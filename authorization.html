@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Authorization | Platinum Motorsports</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root { --navy: #1a365d; --crimson: #b91c1c; --silver: #f8f9fa; --text-dark: #1f2937; --white: #ffffff; }
+        body { margin: 0; font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--text-dark); background-color: var(--silver); display: flex; flex-direction: column; min-height: 100vh; }
+        .top-bar { background-color: var(--crimson); color: var(--white); text-align: center; padding: 0.5rem; font-size: 0.9rem; font-weight: bold; }
+        .top-bar a { color: var(--white); text-decoration: none; }
+        header { background-color: var(--navy); color: var(--white); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        header h1 { margin: 0; font-size: 1.8rem; }
+        header h1 a.logo-link { color: var(--white); text-decoration: none; }
+        nav a { color: var(--white); text-decoration: none; margin-left: 1.5rem; font-weight: bold; }
+        nav a:hover { color: var(--crimson); }
+        footer { background-color: var(--navy); color: var(--white); text-align: center; padding: 2rem 5%; margin-top: auto; }
+
+        /* Container for the digital form */
+        .page-container { 
+            width: 90%; 
+            max-width: 900px; 
+            margin: 2rem auto; 
+            padding: 2.5rem; 
+            background-color: var(--white); 
+            border-radius: 8px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            box-sizing: border-box; 
+        }
+
+        .auth-header { text-align: center; margin-bottom: 2rem; }
+        .auth-header h2 { color: var(--navy); font-family: 'Georgia', serif; margin-bottom: 0.5rem; }
+        .auth-header p { color: #4b5563; font-size: 0.95rem; }
+
+        /* Embed wrapper */
+        .form-embed-wrapper {
+            width: 100%;
+            min-height: 700px;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        @media (max-width: 768px) {
+            .page-container { width: 95%; padding: 1rem; }
+            nav a { margin-left: 0.8rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">24/7 Towing & Repair: <a href="tel:2815550199">(281) 555-0199</a></div>
+
+    <header>
+        <h1><a href="index.html" class="logo-link">Platinum Motorsports</a></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="authorization.html" style="color: var(--crimson);">Work Authorization</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <div class="auth-header">
+            <h2>Digital Repair Work Authorization</h2>
+            <p>Please fill out and digitally sign the form below so our shop can begin processing your vehicle repairs and communicating with your insurance carrier.</p>
+        </div>
+        
+        <div class="form-embed-wrapper">
+            <iframe
+              id="JotFormIFrame-240000000000000"
+              title="Platinum Motorsports Repair Authorization"
+              onload="window.parent.scrollTo(0,0)"
+              allowtransparency="true"
+              allow="geolocation; microphone; camera; fullscreen"
+              src="https://form.jotform.com/YOUR_FORM_ID_HERE"
+              frameborder="0"
+              style="min-width:100%;max-width:100%;height:700px;border:none;"
+              scrolling="yes">
+            </iframe>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Platinum Motorsports Paint & Body Center. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
